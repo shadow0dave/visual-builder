@@ -1,7 +1,21 @@
 {
-  // These tasks will run in order when initializing your CodeSandbox project.
-  "setupTasks": [],
-
-  // These tasks can be run from CodeSandbox. Running one will open a log in the app.
-  "tasks": {}
+  "tasks": {
+    "dev": {
+      "name": "Astro Dev Server",
+      "command": "npm run dev",
+      "runAtStart": true,
+      "preview": {
+        "port": 3000
+      },
+      "restartOn": {
+        "resume": true,
+        "clone": true
+      }
+    }
+  },
+  "setupTasks": [
+    "npm install",
+    "npm i astro @webflow/webflow-cli -g",
+    "echo -e 'node_modules\\n.env*\\n.astro' > .gitignore"
+  ]
 }

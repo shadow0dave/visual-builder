@@ -1,5 +1,9 @@
 {
-  "name": "Devcontainer",
+  "name": "Astro Development Environment",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "containerEnv": {
+    "PRETTIER_ENABLED": "true"
+  },
   "build": {
     "dockerfile": "Dockerfile"
   }

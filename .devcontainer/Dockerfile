@@ -1,13 +1,7 @@
-# CodeSandbox supports debian & ubuntu based images
-# This universal image contains almost all languages and tools
-FROM ghcr.io/codesandbox/devcontainers/universal:latest
+FROM mcr.microsoft.com/devcontainers/javascript-node:20
 
-# Example: install htop by default
-# RUN apt update -y && apt install -y htop
+# Update the package list
+RUN apt update -y
 
-# The project will be mounted in /workspace by default
-
-# Every new shell will open inside the built container
-
-# On top of this build, we install `zsh`, `git` and `docker` as additional
-# Docker layers.
+# Install agent tools
+RUN apt install -y ripgrep fzf

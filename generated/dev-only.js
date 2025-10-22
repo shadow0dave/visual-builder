@@ -14,5 +14,5 @@ if (!isDev) {
 
 if (typeof window !== 'undefined') {
   // Trusted preview hosts should be provided in the format "https://example.design.webflow.com"
-  window.TRUSTED_PREVIEW_HOSTS = [];
+  window.TRUSTED_PREVIEW_HOSTS = ['https://my-dev-tools.design.webflow.com'];
 }

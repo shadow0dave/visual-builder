@@ -1,78 +1,83 @@
-/* Webflow CSS */
+@import url('https://fonts.googleapis.com/css?family=Bitter:400,700,400italic|Changa+One:400,400italic|Droid+Sans:400,700|Droid+Serif:400,700,400italic,700italic|Exo:100,200,300,400,500,600,700,800,900,100italic,200italic,300italic,400italic,500italic,600italic,700italic,800italic,900italic|Great+Vibes:400|Inconsolata:400,700|Lato:100,300,400,700,900,100italic,300italic,400italic,700italic,900italic|Merriweather:300,400,700,900,300italic,400italic,700italic,900italic|Montserrat:100,200,300,400,500,600,700,800,900,100italic,200italic,300italic,400italic,500italic,600italic,700italic,800italic,900italic|Open+Sans:300,400,600,700,800,300italic,400italic,600italic,700italic,800italic|Oswald:200,300,400,500,600,700|PT+Sans:400,700,400italic,700italic|PT+Serif:400,700,400italic,700italic|Ubuntu:300,400,500,700,300italic,400italic,500italic,700italic|Varela:400|Varela+Round:400|Vollkorn:400,700,400italic,700italic|Instrument+Sans:400|Lexend:400&display=swap');
+
+/**
+GENERATED FILE
+
+webflow.css is generated automatically by webflow and is used to expose variables from your webflow design system in your app. 
+Any changes to this file will be overwritten the next time your app is loaded in the workbench.
+
+In order to override any of these variables you can redefine them in a
+css file that is imported globally after the webflow.css on your page.
+
+You can learn more about CSS custom properties here:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties#inheritance_of_custom_properties
+*/
 
 :root {
-  /* Default theme variables that can be overwritten by the designer */
-  --_apps---sizes--radius: 0.625rem;
-  --_apps---colors--background: oklch(1 0 0);
-  --_apps---colors--foreground: oklch(0.145 0 0);
-  --_apps---colors--card: oklch(1 0 0);
-  --_apps---colors--card-foreground: oklch(0.145 0 0);
-  --_apps---colors--popover: oklch(1 0 0);
-  --_apps---colors--popover-foreground: oklch(0.145 0 0);
-  --_apps---colors--primary: oklch(0.205 0 0);
-  --_apps---colors--primary-foreground: oklch(0.985 0 0);
-  --_apps---colors--secondary: oklch(0.97 0 0);
-  --_apps---colors--secondary-foreground: oklch(0.205 0 0);
-  --_apps---colors--muted: oklch(0.97 0 0);
-  --_apps---colors--muted-foreground: oklch(0.556 0 0);
-  --_apps---colors--accent: oklch(0.97 0 0);
-  --_apps---colors--accent-foreground: oklch(0.205 0 0);
-  --_apps---colors--destructive: oklch(0.577 0.245 27.325);
-  --_apps---colors--border: oklch(0.922 0 0); 
-  --_apps---colors--input: oklch(0.922 0 0);
-  --_apps---colors--ring: oklch(0.708 0 0);
-  --_apps---charts--chart-1: oklch(0.646 0.222 41.116);
-  --_apps---charts--chart-2: oklch(0.6 0.118 184.704);
-  --_apps---charts--chart-3: oklch(0.398 0.07 227.392);
-  --_apps---charts--chart-4: oklch(0.828 0.189 84.429);
-  --_apps---charts--chart-5: oklch(0.769 0.188 70.08);
-  --_apps---sidebar--sidebar: oklch(0.985 0 0);
-  --_apps---sidebar--sidebar-foreground: oklch(0.145 0 0);
-  --_apps---sidebar--sidebar-primary: oklch(0.205 0 0);
-  --_apps---sidebar--sidebar-primary-foreground: oklch(0.985 0 0);
-  --_apps---sidebar--sidebar-accent: oklch(0.97 0 0);
-  --_apps---sidebar--sidebar-accent-foreground: oklch(0.205 0 0);
-  --_apps---sidebar--sidebar-border: oklch(0.922 0 0);
-  --_apps---sidebar--sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  /* Dark theme variables that can be overwritten by the designer */
-  --_apps---colors--background-dark: oklch(0.145 0 0);
-  --_apps---colors--foreground-dark: oklch(0.985 0 0);
-  --_apps---colors--card-dark: oklch(0.205 0 0);
-  --_apps---colors--card-foreground-dark: oklch(0.985 0 0);
-  --_apps---colors--popover-dark: oklch(0.205 0 0);
-  --_apps---colors--popover-foreground-dark: oklch(0.985 0 0);
-  --_apps---colors--primary: oklch(0.922 0 0);
-  --_apps---colors--primary-foreground: oklch(0.205 0 0);
-  --_apps---colors--secondary-dark: oklch(0.269 0 0);
-  --_apps---colors--secondary-foreground-dark: oklch(0.985 0 0);
-  --_apps---colors--muted-dark: oklch(0.269 0 0);
-  --_apps---colors--muted-foreground-dark: oklch(0.708 0 0);
-  --_apps---colors--accent-dark: oklch(0.269 0 0);
-  --_apps---colors--accent-foreground-dark: oklch(0.985 0 0);
-  --_apps---colors--destructive-dark: oklch(0.704 0.191 22.216);
-  --_apps---colors--border-dark: oklch(1 0 0 / 10%);
-  --_apps---colors--input-dark: oklch(1 0 0 / 15%);
-  --_apps---colors--ring-dark: oklch(0.556 0 0);
-  --_apps---charts--chart-1-dark: oklch(0.488 0.243 264.376);
-  --_apps---charts--chart-2-dark: oklch(0.696 0.17 162.48);
-  --_apps---charts--chart-3-dark: oklch(0.769 0.188 70.08);
-  --_apps---charts--chart-4-dark: oklch(0.627 0.265 303.9);
-  --_apps---charts--chart-5-dark: oklch(0.645 0.246 16.439);
-  --_apps---sidebar--sidebar-dark: oklch(0.205 0 0);
-  --_apps---sidebar--sidebar-foreground-dark: oklch(0.985 0 0);
-  --_apps---sidebar--sidebar-primary-dark: oklch(
-    0.488 0.243 264.376
-  );
-  --_apps---sidebar--sidebar-primary-foreground-dark: oklch(
-    0.985 0 0
-  );
-  --_apps---sidebar--sidebar-accent-dark: oklch(0.269 0 0);
-  --_apps---sidebar--sidebar-accent-foreground-dark: oklch(
-    0.985 0 0
-  );
-  --_apps---sidebar--sidebar-border-dark: oklch(1 0 0 / 10%);
-  --_apps---sidebar--sidebar-ring-dark: oklch(0.556 0 0);
+  --_apps---typography--heading-font: Lexend, sans-serif;
+  --_apps---typography--body-font: 'Instrument Sans', sans-serif;
+  --_apps---typography--button-font: 'Instrument Sans', sans-serif;
+  --_apps---sizes--radius: 0.5rem;
+  --_apps---colors--background: #FFFFFF;
+  --_apps---colors--foreground: #000000;
+  --_apps---colors--card: #FFFFFF;
+  --_apps---colors--card-foreground: #000000;
+  --_apps---colors--popover: #FFFFFF;
+  --_apps---colors--popover-foreground: #000000;
+  --_apps---colors--primary: #CBF36E;
+  --_apps---colors--primary-foreground: #000000;
+  --_apps---colors--secondary: #F3F3F3;
+  --_apps---colors--secondary-foreground: rgba(0, 0, 0, 0.6);
+  --_apps---colors--muted: #F3F3F3;
+  --_apps---colors--muted-foreground: rgba(0, 0, 0, 0.6);
+  --_apps---colors--accent: #F3F3F3;
+  --_apps---colors--accent-foreground: rgba(0, 0, 0, 0.6);
+  --_apps---colors--destructive: #FF4D4F;
+  --_apps---colors--border: rgba(0, 0, 0, 0.1);
+  --_apps---colors--input: rgba(0, 0, 0, 0.2);
+  --_apps---colors--ring: #CBF36E;
+  --_apps---charts--chart-1: #E1F7A0;
+  --_apps---charts--chart-2: #D0EBA0;
+  --_apps---charts--chart-3: #CBF36E;
+  --_apps---charts--chart-4: #A8C63A;
+  --_apps---charts--chart-5: #7D9B2A;
+  --_apps---sidebar--sidebar: #FFFFFF;
+  --_apps---sidebar--sidebar-foreground: #000000;
+  --_apps---sidebar--sidebar-primary: #CBF36E;
+  --_apps---sidebar--sidebar-primary-foreground: #000000;
+  --_apps---sidebar--sidebar-accent: #F3F3F3;
+  --_apps---sidebar--sidebar-accent-foreground: rgba(0, 0, 0, 0.6);
+  --_apps---sidebar--sidebar-border: rgba(0, 0, 0, 0.2);
+  --_apps---sidebar--sidebar-ring: #CBF36E;
+  --_apps---colors--background-dark: #000000;
+  --_apps---colors--foreground-dark: #FFFFFF;
+  --_apps---colors--card-dark: #000000;
+  --_apps---colors--card-foreground-dark: #FFFFFF;
+  --_apps---colors--popover-dark: #000000;
+  --_apps---colors--popover-foreground-dark: #FFFFFF;
+  --_apps---colors--primary-dark: #CBF36E;
+  --_apps---colors--primary-foreground-dark: #000000;
+  --_apps---colors--secondary-dark: #000000;
+  --_apps---colors--secondary-foreground-dark: rgba(255, 255, 255, 0.6);
+  --_apps---colors--muted-dark: rgba(0, 0, 0, 0.8);
+  --_apps---colors--muted-foreground-dark: rgba(255, 255, 255, 0.6);
+  --_apps---colors--accent-dark: rgba(0, 0, 0, 0.8);
+  --_apps---colors--accent-foreground-dark: rgba(255, 255, 255, 0.6);
+  --_apps---colors--destructive-dark: #FF4C4C;
+  --_apps---colors--border-dark: rgba(255, 255, 255, 0.2);
+  --_apps---colors--input-dark: rgba(255, 255, 255, 0.1);
+  --_apps---colors--ring-dark: #CBF36E;
+  --_apps---charts--chart-1-dark: #E0E7A0;
+  --_apps---charts--chart-2-dark: #C4D600;
+  --_apps---charts--chart-3-dark: #CBF36E;
+  --_apps---charts--chart-4-dark: #A3B700;
+  --_apps---charts--chart-5-dark: #8A9B00;
+  --_apps---sidebar--sidebar-dark: #000000;
+  --_apps---sidebar--sidebar-foreground-dark: #FFFFFF;
+  --_apps---sidebar--sidebar-primary-dark: #CBF36E;
+  --_apps---sidebar--sidebar-primary-foreground-dark: #000000;
+  --_apps---sidebar--sidebar-accent-dark: #000000;
+  --_apps---sidebar--sidebar-accent-foreground-dark: rgba(255, 255, 255, 0.6);
+  --_apps---sidebar--sidebar-border-dark: rgba(255, 255, 255, 0.1);
+  --_apps---sidebar--sidebar-ring-dark: #CBF36E;
 }

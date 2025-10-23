@@ -278,7 +278,7 @@ export function Canvas() {
           <div className="flex items-center justify-center h-96 text-[#999]">
             <div className="text-center">
               <div className="text-6xl mb-4">📐</div>
-              <p className="text-lg font-medium mb-2 text-[#666]">Start building</p>
+              <p className="text-lg font-medium mb-2 text-[#ef4444]">Build your site</p>
               <p className="text-sm text-[#999]">Drag elements from the left panel to get started</p>
             </div>
           </div>

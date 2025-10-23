@@ -1,12 +1,18 @@
 {
-  "cloud": {
-    "framework": "astro"
-  },
-  "devlink": {
-    "rootDir": "./src/site-components",
-    "cssModules": true,
-    "fileExtensions": {
-      "js": "jsx"
+    "cloud": {
+        "framework": "astro",
+        "project_id": "da15794c-ac6f-4d76-a3ea-34a8f76218b0"
+    },
+    "devlink": {
+        "rootDir": "./src/site-components",
+        "cssModules": true,
+        "fileExtensions": {
+            "js": "jsx"
+        }
+    },
+    "telemetry": {
+        "global": {
+            "allowTelemetry": true
+        }
     }
-  }
 }

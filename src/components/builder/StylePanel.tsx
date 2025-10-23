@@ -67,8 +67,8 @@ export function StylePanel() {
   return (
     <div className="h-full bg-[#1e1e1e] overflow-y-auto">
       <div className="p-4 border-b border-[#2d2d2d]">
-        <h2 className="text-sm font-semibold text-[#f0f0f0] uppercase tracking-wide">Properties</h2>
-        <p className="text-xs text-[#a0a0a0] mt-1 capitalize">
+        <h2 className="text-sm font-semibold !text-[#f0f0f0] uppercase tracking-wide">Style</h2>
+        <p className="text-xs !text-[#a0a0a0] mt-1 capitalize">
           {selectedElement.type}
         </p>
       </div>
